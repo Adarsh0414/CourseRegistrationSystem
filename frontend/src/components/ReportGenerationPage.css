@@ -1,0 +1,61 @@
+.report-generation-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.report-generation-container h1, .report-generation-container h2 {
+    color: #333;
+}
+
+.report-generation-container p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.report-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.report-controls select,
+.report-controls button {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.report-controls button {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+.report-controls button:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+.report-controls button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.error-message {
+    color: red;
+    margin-top: 10px;
+}
+
+.report-output {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto; /* For wide content */
+}
+
+.report-output pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}

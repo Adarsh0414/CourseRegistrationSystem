@@ -1,0 +1,85 @@
+.course-management-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.course-management-container h1, .course-management-container h2 {
+    color: #333;
+}
+
+.course-management-container form {
+    margin-bottom: 30px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.course-management-container form input,
+.course-management-container form textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding in element's total width and height */
+}
+
+.course-management-container form button {
+    padding: 10px 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+}
+
+.course-management-container form button:hover {
+    background-color: #0056b3;
+}
+
+.course-management-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.course-management-container th,
+.course-management-container td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.course-management-container th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.course-management-container tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.course-management-container tr:hover {
+    background-color: #ddd;
+}
+
+.course-management-container td button {
+    padding: 5px 10px;
+    margin-right: 5px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    background-color: #28a745; /* Green for Edit */
+    color: white;
+}
+
+.course-management-container td button:last-child {
+    background-color: #dc3545; /* Red for Delete */
+}
+
+.course-management-container td button:hover {
+    opacity: 0.9;
+}

@@ -1,0 +1,57 @@
+.student-management-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.student-management-container h1, .student-management-container h2 {
+    color: #333;
+}
+
+.student-management-container p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.student-management-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.student-management-container th,
+.student-management-container td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.student-management-container th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.student-management-container tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.student-management-container tr:hover {
+    background-color: #ddd;
+}
+
+.student-management-container td button {
+    padding: 5px 10px;
+    margin-right: 5px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    background-color: #007bff; /* Blue for Edit */
+    color: white;
+}
+
+.student-management-container td button:last-child {
+    background-color: #dc3545; /* Red for Delete */
+}
+
+.student-management-container td button:hover {
+    opacity: 0.9;
+}

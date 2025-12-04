@@ -1,0 +1,41 @@
+.faculty-dashboard-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.faculty-dashboard-container h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.faculty-dashboard-container p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.faculty-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+}
+
+.faculty-nav ul li {
+    margin-right: 15px;
+}
+
+.faculty-nav ul li a {
+    text-decoration: none;
+    color: #007bff;
+    padding: 10px 0;
+    display: block;
+}
+
+.faculty-nav ul li a:hover {
+    color: #0056b3;
+    border-bottom: 2px solid #0056b3;
+}
